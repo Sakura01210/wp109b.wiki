@@ -2,7 +2,7 @@
 
 *第一周
 
-... html
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -16,7 +16,7 @@
 
     </body>
     </html>
-...
+```
 
 
 ##markdown

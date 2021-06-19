@@ -58,4 +58,4 @@
 
 ---
 
-  <h2>[home](https://github.com/Sakura01210/wp109b/wiki)</h2>
+[home](https://github.com/Sakura01210/wp109b/wiki)

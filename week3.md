@@ -1,1 +1,0 @@
-[.....](https://github.com/nakirifumiya/wp109b.wiki.git)

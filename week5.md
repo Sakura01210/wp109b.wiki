@@ -71,3 +71,7 @@ https://deno.land/manual/getting_started/installation?fbclid=IwAR0pzD5hFOP1Znday
 </html>
 
 ```
+
+---
+
+[home](https://github.com/Sakura01210/wp109b/wiki)

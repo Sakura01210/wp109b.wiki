@@ -42,7 +42,11 @@ border有三種設定可以設置 分別是 1-框線粗細 線段性質 跟顏�
 
 #放置背景圖片
 
+```html
+
 body {
   background-image: url("paper.gif");
 }
 p1{ text-decoration : 設定文字樣式 }
+
+```

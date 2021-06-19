@@ -55,5 +55,7 @@
 > Markdown使用電郵用字元「>」來引用。
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
+
 ---
-[home](https://github.com/Sakura01210/wp109b/wiki)
+
+<h2>[home](https://github.com/Sakura01210/wp109b/wiki)</h2>

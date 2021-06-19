@@ -1,4 +1,4 @@
-<h1>CSS Introduction(CSS介紹):<h1>
+<h1>CSS Introduction(CSS介紹):</h1>
 CSS 用於定義網頁的樣式，包括不同設備和屏幕尺寸的設計、佈局和顯示變化。
 
 ```html
@@ -32,7 +32,7 @@ p {
 
 ```
 
-<h1>代表他的id</h1>
+<h2>代表他的id</h2>
 
 .代表他使用class
 

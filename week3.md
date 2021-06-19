@@ -31,6 +31,68 @@ p {
 </html>
 
 ```
+<h2>How To Add CSS(如何加入CSS):</h2>
+External CSS(由外部加入CSS):
+
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+Internal CSS(由內部加入CSS):
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: linen;
+}
+
+h1 {
+  color: maroon;
+  margin-left: 40px;
+} 
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+Inline CSS(行內加入CSS):
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="color:blue;text-align:center;">This is a heading</h1>
+<p style="color:red;">This is a paragraph.</p>
+
+</body>
+</html>
+
+```
+
+<h2>CSS Comments(CSS註解):</h2>
+
+```html
+
+/* This is a single-line comment */
+p {
+  color: red;
+}
+
+```
 
 <h2>代表他的id</h2>
 

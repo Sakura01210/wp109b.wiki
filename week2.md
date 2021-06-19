@@ -1,7 +1,10 @@
 #我的網頁設計課程筆記
 
 *第二周(weekone.md/)
-```
+
+--------------
+
+```html
 <img src="img_girl.jpg"> 圖片
 <img src="img_typo.jpg" alt="Girl with a jacket"> alt 圖片不存在時顯示文字
 <p style="color:red;">This is a red paragraph.</p> style 改變文字樣式 ##0000加色碼可代替顏色00紅00綠00藍(16進位)

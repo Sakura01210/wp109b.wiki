@@ -23,6 +23,8 @@ background-repeat:no-repeat;設定背景圖案不自己重複
 
 border有三種設定可以設置 分別是 1-框線粗細 線段性質 跟顏色
 
+```html
+
 <!DOCTYPE html>
 <html>
 <body>
@@ -35,6 +37,9 @@ border有三種設定可以設置 分別是 1-框線粗細 線段性質 跟顏�
 
 </body>
 </html>
+
+```
+
 #放置背景圖片
 
 body {

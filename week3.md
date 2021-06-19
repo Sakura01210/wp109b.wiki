@@ -1,4 +1,4 @@
-```html
+
 代表他的id
 .代表他使用class
 
@@ -11,13 +11,16 @@ p1{ color:blue; font-size:30px; } /可以格式化他的輸出/
 
 background-repeat:no-repeat;設定背景圖案不自己重複
 
-```
-
 #用文字設定 段落顏色
+
+```html
 
 <h1 style="color:Tomato;">Hello World</h1>
 <p style="color:DodgerBlue;">Sea...</p>
 <p style="color:MediumSeaGreen;">Man...</p>
+
+```
+
 border有三種設定可以設置 分別是 1-框線粗細 線段性質 跟顏色
 
 <!DOCTYPE html>

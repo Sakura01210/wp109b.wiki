@@ -1,3 +1,37 @@
+<h1>CSS Introduction(CSS介紹):<h1>
+CSS 用於定義網頁的樣式，包括不同設備和屏幕尺寸的設計、佈局和顯示變化。
+
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>My First CSS Example</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+
+```
+
 <h1>代表他的id</h1>
 
 .代表他使用class

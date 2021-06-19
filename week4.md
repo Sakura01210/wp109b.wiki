@@ -26,7 +26,9 @@
 ```
 
 <h3>Adjacent Sibling Selector (+)//定位兄弟，立即兄弟，在後面的算，前面的不算</h3>
+
 ```html
+
 <p>The + selector is used to select an element that is directly after another specific element.</p>
 <p>The following example selects the first p element that are placed immediately after div elements:</p>
 
@@ -45,7 +47,9 @@
 
 <p>Paragraph 7. After a div.</p>
 <p>Paragraph 8. After a div.</p>
+
 ```
+
 General Sibling Selector (~)
 div ~ p {
   background-color: yellow;

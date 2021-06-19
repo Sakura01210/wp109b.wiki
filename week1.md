@@ -50,7 +50,7 @@
 
 [連結](http://example.com)
 
-![圖](Icon-pictures.png "icon")
+![圖](9.png "comic")
 
 > Markdown使用電郵用字元「>」來引用。
 

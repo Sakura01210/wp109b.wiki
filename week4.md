@@ -50,7 +50,10 @@
 
 ```
 
-General Sibling Selector (~)
+<h3>General Sibling Selector (~)</h3>
+
+```html
+
 div ~ p {
   background-color: yellow;
 }
@@ -71,46 +74,105 @@ div ~ p {
 <code>Some code.</code>
 <p>Paragraph 4.</p>
 
-CSS Overflow
-visible
+```
+
+<h1>CSS Overflow</h1>
+<h3>visible</h3>
+
+```html
+
 You can use the overflow property when you want to have better control of the layout. The overflow property specifies what happens if content overflows an element's box.
 會超出框外
+
+```
+
+```html
+
 div {
   width: 200px;
   height: 50px;
   background-color: #eee;
   overflow: visible;
 }
-hidden
+
+```
+
+<h3>hidden</h3>
+
+```html
+
 With the hidden value, the overflow is clipped, and the rest of the content is hidden:
 會遮住框外的地方
+
+```
+
+```html
+
 div {
   overflow: hidden;
 }
-scroll
+
+```
+
+<h3>scroll</h3>
+
+```html
+
 Setting the value to scroll, the overflow is clipped and a scrollbar is added to scroll inside the box. Note that this will add a scrollbar both horizontally and vertically (even if you do not need it):
 做出拉條，可上下移動，就算不需要
+
+```
+
+```html
+
 div {
   overflow: scroll;
 }
 
-auto
+```
+
+<h3>auto</h3>
+
+```html
+
 The auto value is similar to scroll, but it adds scrollbars only when necessary:
 類似scroll但只有需要才用
+
+```
+
+```html
+
 div {
   overflow: auto;
 }
-overflow-x and overflow-y
+
+```
+
+<h3>overflow-x and overflow-y</h3>
+
+```html
+
 The overflow-x and overflow-y properties specifies whether to change the overflow of content just horizontally or vertically (or both):
 
 overflow-x specifies what to do with the left/right edges of the content.
 overflow-y specifies what to do with the top/bottom edges of the content.
 指定X或Y
+
+```
+
+```html
+
 div {
   overflow-x: hidden; /* Hide horizontal scrollbar */
   overflow-y: scroll; /* Add vertical scrollbar */
 }
-The float Property
+
+```
+
+<h3>The float Property</h3>
+
+```html
+
 The float property is used for positioning and formatting content e.g. let an image float left to the text in a container.
 
 The float property can have one of the following values:
@@ -120,20 +182,52 @@ The float property can have one of the following values:
 ● none - The element does not float (will be displayed just where it occurs in the text). This is default
 ● inherit - The element inherits the float value of its parent
 In its simplest use, the float property can be used to wrap text around images.
-float: right;
+
+```
+<h3>float: right;</h3>
+
+```html
+
 img {
   float: right;
 }
-float: left;
+
+```
+
+<h3>float: left;</h3>
+
+```html
+
 img {
   float: left;
 }
-No float
+
+```
+
+<h3>No float</h3>
+
+```html
+
 In the following example the image will be displayed just where it occurs in the text (float: none;):
+
+```
+
+```html
+
   float: none;
 }
-Float Next To Each Other
+
+```
+
+<h3>Float Next To Each Other</h3>
+
+```html
+
 Normally div elements will be displayed on top of each other. However, if we use float: left we can let elements float next to each other
+
+```
+
+```html
 
 div {
   float: left;
@@ -151,7 +245,13 @@ div {
 .div3 {
   background: green;
 }
-The clear Property
+
+```
+
+<h3>The clear Property</h3>
+
+```html
+
 The clear property specifies what elements can float beside the cleared element and on which side.
 
 The clear property can have one of the following values:
@@ -164,23 +264,55 @@ inherit - The element inherits the clear value of its parent
 The most common way to use the clear property is after you have used a float property on an element.
 
 When clearing floats, you should match the clear to the float: If an element is floated to the left, then you should clear to the left. Your floated element will continue to float, but the cleared element will appear below it on the web page.
-The clearfix Hack
+
+```
+
+<h3>The clearfix Hack</h3>
+
+```html
+
 If an element is taller than the element containing it, and it is floated, it will "overflow" outside of its container:
+
+```
+
+```html
+
 .clearfix {
   overflow: auto;
 }
+
+```
+
+```html
+
 The overflow: auto clearfix works well as long as you are able to keep control of your margins and padding (else you might see scrollbars). The new, modern clearfix hack however, is safer to use, and the following code is used for most webpages
+
+```
+
+```html
+
 .clearfix::after {
   content: "";
   clear: both;
   display: table;
 }
-CSS Layout - display: inline-block
+
+```
+
+<h3>CSS Layout - display: inline-block</h3>
+
+```html
+
 Compared to display: inline, the major difference is that display: inline-block allows to set a width and height on the element.
 
 Also, with display: inline-block, the top and bottom margins/paddings are respected, but with display: inline they are not.
 
 Compared to display: block, the major difference is that display: inline-block does not add a line-break after the element, so the element can sit next to other elements.
+
+```
+
+```html
+
 span.a {
   display: inline; /* the default for span */
   width: 100px;
@@ -207,8 +339,19 @@ span.c {
   border: 1px solid blue;
   background-color: yellow;
 }//上下大格突顯
-Using inline-block to Create Navigation Links
+
+```
+
+<h3>Using inline-block to Create Navigation Links</h3>
+
+```html
+
 One common use for display: inline-block is to display list items horizontally instead of vertically. 
+
+```
+
+```html
+
 .nav {
   background-color: yellow;
   list-style-type: none;
@@ -222,22 +365,55 @@ One common use for display: inline-block is to display list items horizontally i
   font-size: 20px;
   padding: 20px;
 }
-Pseudo-classes and CSS Classes
+
+```
+
+<h3>Pseudo-classes and CSS Classes</h3>
+
+```html
+
 Pseudo-classes can be combined with CSS classes:
 
 When you hover over the link in the example, it will change color:
+
+```
+
+```html
+
 a.highlight:hover {
   color: #ff0000;
 }
-Hover on
+
+```
+
+<h3>Hover on</h3>
+
+```html
+
 An example of using the :hover pseudo-class on a <div> element:
+
+```
+
+```html
+
 div:hover {
   background-color: blue;
 }
-Simple Tooltip Hover
+
+```
+
+<h3>Simple Tooltip Hover</h3>
+
+```html
+
 Hover over a <div> element to show a <p> element (like a tooltip):
 
 Hover over me to show the <p> element.
+
+```
+
+```html
+
 p {
   display: none;
   background-color: yellow;
@@ -247,28 +423,62 @@ p {
 div:hover p {
   display: block;
 }
-The ::first-line Pseudo-element
+
+```
+
+<h3>The ::first-line Pseudo-element</h3>
+
+```html
+
 The ::first-line pseudo-element is used to add a special style to the first line of a text.
+
+```
+
+```html
+
 p::first-line {
   color: #ff0000;
   font-variant: small-caps;
 }
-Transparent Image
+
+```
+
+<h3>Transparent Image</h3>
+
+```html
+
 The opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
-CSS Navigation Bar
-Navigation Bar = List of Links
+
+```
+
+<h1>CSS Navigation Bar</h1>
+<h3>Navigation Bar = List of Links</h3>
+
+```html
+
 <ul>
   <li><a href="default.asp">Home</a></li>
   <li><a href="news.asp">News</a></li>
   <li><a href="contact.asp">Contact</a></li>
   <li><a href="about.asp">About</a></li>
 </ul>
+
+```
+
+```html
+
 ● Home
 ● News
 ● Contact
 ● About
 Note: We use href="#" for test links. In a real web site this would be URLs.
-Vertical Navigation Bar Examples
+
+```
+
+<h3>Vertical Navigation Bar Examples</h3>
+
+```html
+
 ul {
   list-style-type: none;
   margin: 0;
@@ -289,15 +499,44 @@ li a:hover {
   background-color: #555;
   color: white;
 }
-CSS [attribute="value"] Selector
+
+```
+
+<h3>CSS [attribute="value"] Selector</h3>
+
+```html
+
 <h2>CSS [attribute="value"] Selector</h2>
 <p>The link with target="_blank" gets a yellow background:</p>
 
 <a href="https://www.w3schools.com">w3schools.com</a>
 <a href="http://www.disney.com" target="_blank">disney.com</a>
 <a href="http://www.wikipedia.org" target="_top">wikipedia.org</a>
-CSS border-radius-指定每個角
-四個值-border-radius：15px 50px 30px 5px; （第一個值適用於左上角，第二個值適用於右上角，第三個值適用於右下角，第四個值適用於左下角）： 
+
+```
+
+<h3>CSS border-radius-指定每個角</h3>
+
+```html
+
+四個值-border-radius：15px 50px 30px 5px; （第一個值適用於左上角，第二個值適用於右上角，第三個值適用於右下角，第四個值適用於左下角）：
+
+```
+
+```html
+ 
 三個值-border-radius：15px 50px 30px; （第一個值適用於左上角，第二個值適用於右上角和左下角，第三個值適用於右下角）：
+
+```
+
+```html
+
 兩個值-border-radius：15px 50px; （第一個值適用於左上角和右下角，第二個值適用於右上角和左下角）：
+
+```
+
+```html
+
 一個值-border-radius：15px; （該值適用於所有四個角，均四捨五入：
+
+```

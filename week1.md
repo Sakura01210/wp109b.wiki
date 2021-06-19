@@ -1,5 +1,3 @@
-[home](https://github.com/Sakura01210/wp109b/wiki)
----
 #我的網頁設計課程筆記
 
 *第一周
@@ -57,3 +55,5 @@
 > Markdown使用電郵用字元「>」來引用。
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
+---
+[home](https://github.com/Sakura01210/wp109b/wiki)

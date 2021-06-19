@@ -1,5 +1,5 @@
 
-代表他的id
+<t>代表他的id</t>
 .代表他使用class
 
 p1{ color:blue; font-size:30px; } /可以格式化他的輸出/

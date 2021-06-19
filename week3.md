@@ -1,3 +1,4 @@
+```html
 代表他的id
 .代表他使用class
 
@@ -9,6 +10,8 @@ p1{ color:blue; font-size:30px; } /可以格式化他的輸出/
 /* ....... */ 這是css的註解
 
 background-repeat:no-repeat;設定背景圖案不自己重複
+
+```
 
 #用文字設定 段落顏色
 

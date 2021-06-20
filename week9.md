@@ -38,7 +38,7 @@ each[3,4,5,6] //印出3,4,5,6
 
 ```
 
-<h2>###物件<h2>
+<h2>###物件</h2>
 
 ```html
 
@@ -77,3 +77,7 @@ console.log("a.mul(b)=%s", a.mul(b));
 console.log("x=%s", x);
 
 ```
+
+---
+
+[home](https://github.com/Sakura01210/wp109b/wiki)

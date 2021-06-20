@@ -99,3 +99,7 @@ class Animal
 }
 
 ```
+
+---
+
+[home](https://github.com/Sakura01210/wp109b/wiki)
